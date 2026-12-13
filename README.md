@@ -95,3 +95,11 @@ Contributions, issues, and feature requests are welcome! Feel free to check the 
 
 ## 📝 License
 This project is open source and available under the [MIT License](LICENSE).
+
+## Future Improvements
+
+- Improve prediction accuracy.
+- Add more agricultural datasets.
+- Integrate weather forecasting.
+- Provide personalized fertilizer recommendations.
+- Develop an AI-powered farming assistant.
